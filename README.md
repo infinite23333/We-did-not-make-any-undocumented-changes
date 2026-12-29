@@ -17,4 +17,4 @@
 下個版本我們會有一次載具系統的專項調優，這個專項調優會讓整個載具的操作的真實性會增加。我們還在爆肝中，具體的資訊會在後續的前瞻直播中跟大家詳細介紹。載具的配件方案的保存和局內可選功能，我們也在準備當中。以上是我們近期關注到大家比較集中的問題和反饋。S2 的巨變賽季也進入到後半段，下個賽季眾多新內容和優化，我們也在猛猛的準備，預計過陣子會準備更多豐富的影片和乾貨，開個直播跟大家再聊聊。感謝大家看到這裡，也感謝各位幹員的支持，我們準備好版本，下次見。
 
 
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=113700132361554&bvid=BV17qCgY6EaT&cid=27483571875&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+[![制作人答疑丨暗改？腾龙改名？外挂补偿]((https://www.bilibili.com/video/BV17qCgY6EaT/)]
